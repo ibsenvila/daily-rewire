@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Daily Rewire</title>
+  <link>https://ibsenvila.github.io/daily-rewire/</link>
+  <atom:link href="https://ibsenvila.github.io/daily-rewire/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>A daily English briefing for Ibsen, made for listening on the go. Monday: Walt (service innovation, hospitality and the funeral sector). Tuesday: Warren (investments). Wednesday: Caldwell (health). Thursday: Arnold (training). Friday: Alfred (a lighter, trending topic).</description>
+  <language>en-us</language>
+  <itunes:author>Ibsen Vila</itunes:author>
+  <itunes:owner><itunes:name>Ibsen Vila</itunes:name></itunes:owner>
+  <itunes:image href="https://ibsenvila.github.io/daily-rewire/cover.jpg"/>
+  <itunes:block>yes</itunes:block>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:category text="Business"/>
+  <image><url>https://ibsenvila.github.io/daily-rewire/cover.jpg</url><title>Daily Rewire</title><link>https://ibsenvila.github.io/daily-rewire/</link></image>
+  <item>
+   <title>Practice Before the Hardest Day</title>
+   <description>Walt's briefing for Wednesday, 9 December 2026: why the best service teams rehearse the hardest conversation of the day before it happens. From Resorts World Sentosa's AI role-play lab to Kahneman's peak-end rule and the Tokyo bullet-train cleaning crews, plus practical ideas for Grupo Morada, including a moment budget for frontline teams and a clean handoff between machine and human.</description>
+   <itunes:summary>Walt's briefing for Wednesday, 9 December 2026: why the best service teams rehearse the hardest conversation of the day before it happens. From Resorts World Sentosa's AI role-play lab to Kahneman's peak-end rule and the Tokyo bullet-train cleaning crews, plus practical ideas for Grupo Morada, including a moment budget for frontline teams and a clean handoff between machine and human.</itunes:summary>
+   <itunes:author>Walt</itunes:author>
+   <enclosure url="https://ibsenvila.github.io/daily-rewire/episodes/2026-12-09-walt-practice-before-the-hardest-day.mp3" length="16258133" type="audio/mpeg"/>
+   <guid isPermaLink="false">daily-rewire-2026-12-09-walt</guid>
+   <pubDate>Wed, 09 Dec 2026 07:00:00 -0300</pubDate>
+   <itunes:duration>0:22:35</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
