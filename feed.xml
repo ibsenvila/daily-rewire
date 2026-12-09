@@ -9,7 +9,6 @@
   <itunes:author>Ibsen Vila</itunes:author>
   <itunes:owner><itunes:name>Ibsen Vila</itunes:name></itunes:owner>
   <itunes:image href="https://ibsenvila.github.io/daily-rewire/cover.jpg"/>
-  <itunes:block>yes</itunes:block>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:category text="Business"/>
