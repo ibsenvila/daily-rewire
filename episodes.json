@@ -75,5 +75,16 @@
   "dur": 1240,
   "size": 14880122,
   "pub": "Thu, 17 Dec 2026 07:00:00 -0300"
+ },
+ {
+  "guid": "daily-rewire-2026-12-18-alfred",
+  "date": "2026-12-18",
+  "title": "The Clock Inside the Atom",
+  "host": "Alfred",
+  "file": "2026-12-18-alfred-the-clock-inside-the-atom.mp3",
+  "desc": "Physics World just named the world's first nuclear clocks its 2026 Breakthrough of the Year. From thorium-229 crystals to John Harrison's marine chronometer and dark-matter hunts, what keeping time inside the shielded core of an atom teaches us about staying steady amid noise.",
+  "dur": 1227,
+  "size": 14720566,
+  "pub": "Fri, 18 Dec 2026 07:00:00 -0300"
  }
 ]
