@@ -130,5 +130,16 @@
   "dur": 1205,
   "size": 14461640,
   "pub": "Thu, 24 Dec 2026 07:00:00 -0300"
+ },
+ {
+  "guid": "daily-rewire-2026-12-25-alfred",
+  "date": "2026-12-25",
+  "title": "Hidden in the Archive",
+  "host": "Alfred",
+  "file": "2026-12-25-alfred-hidden-in-the-archive.mp3",
+  "desc": "A University of Toronto astrophysics PhD student typed four words — 'Please find Planet Nine' — and five hours later an AI model surfaced a hidden dwarf planet candidate (2010 WD81) sitting in 2010 telescope archives. From Caltech's Mike Brown to charred Roman scrolls at Herculaneum, Alfred explores what it means when the next big discovery is already hidden in plain sight.",
+  "dur": 1327,
+  "size": 15919900,
+  "pub": "Fri, 25 Dec 2026 07:00:00 -0300"
  }
 ]
