@@ -163,5 +163,16 @@
   "dur": 1280,
   "size": 15359103,
   "pub": "Tue, 29 Dec 2026 07:00:00 -0300"
+ },
+ {
+  "guid": "daily-rewire-2026-12-30-alfred",
+  "date": "2026-12-30",
+  "title": "Same Time Tomorrow",
+  "host": "Alfred",
+  "file": "2026-12-30-alfred-same-time-tomorrow.mp3",
+  "desc": "Why a steady sleep rhythm may matter as much as hours of sleep: a new 14,000-person PNAS study, a geologist in a cave, the Nobel-winning clock in our cells, and what it means for meals, shifts and care at Grupo Morada.",
+  "dur": 1216,
+  "size": 14592984,
+  "pub": "Wed, 30 Dec 2026 07:00:00 -0300"
  }
 ]
