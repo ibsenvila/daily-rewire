@@ -174,5 +174,16 @@
   "dur": 1216,
   "size": 14592984,
   "pub": "Wed, 30 Dec 2026 07:00:00 -0300"
+ },
+ {
+  "guid": "daily-rewire-2026-12-31-alfred",
+  "date": "2026-12-31",
+  "title": "Steer by the Lighthouse",
+  "host": "Alfred",
+  "file": "2026-12-31-alfred-steer-by-the-lighthouse.mp3",
+  "desc": "On New Year's Eve, a Stockholm study on resolutions, new surveys putting strength ahead of the scale, and Amundsen's twenty-mile march show why a steady goal you can keep beats heroic bursts.",
+  "dur": 1230,
+  "size": 14763511,
+  "pub": "Thu, 31 Dec 2026 07:00:00 -0300"
  }
 ]
