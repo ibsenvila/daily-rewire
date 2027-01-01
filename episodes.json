@@ -185,5 +185,16 @@
   "dur": 1230,
   "size": 14763511,
   "pub": "Thu, 31 Dec 2026 07:00:00 -0300"
+ },
+ {
+  "guid": "daily-rewire-2027-01-01-alfred",
+  "date": "2027-01-01",
+  "title": "Borrow, Add, and Pass It On",
+  "host": "Alfred",
+  "file": "2027-01-01-alfred-borrow-add-and-pass-it-on.mp3",
+  "desc": "On Public Domain Day 2027, Winnie-the-Pooh in Brazil and the films, books and songs of 1931 in the United States show how culture grows when we borrow, add our own verse and pass it on.",
+  "dur": 1328,
+  "size": 15936200,
+  "pub": "Fri, 01 Jan 2027 07:00:00 -0300"
  }
 ]
